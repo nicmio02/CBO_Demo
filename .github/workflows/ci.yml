@@ -1,0 +1,84 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  python-tests:
+    name: Python Pipeline & Backend Checks
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install system PDF tools
+        run: sudo apt-get update && sudo apt-get install -y poppler-utils
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r backend/requirements.txt
+
+      - name: Validate rules database against CSV sources
+        run: python scripts/build_rules_db.py --check
+
+      - name: Run pipeline & evaluation workbench tests
+        run: |
+          python -m pipeline.tests.test_rules_db
+          python -m pipeline.tests.test_synthetic_e2e
+          python -m pipeline.tests.test_run_cbc_edges
+          python -m pipeline.tests.test_norm_overrides
+          python -m pipeline.tests.test_ds_md_conversion
+          python -m pipeline.tests.test_format_detection
+          python -m pipeline.tests.test_merge_rules
+          python -m pipeline.tests.test_pairing_rules
+          python -m pipeline.tests.test_plausibility
+          python -m pipeline.tests.test_scan_check
+          python -m pipeline.tests.test_manual_input
+          python -m testing_site.tests.test_linkage
+          python -m testing_site.tests.test_parity
+
+      - name: Run backend unit tests
+        env:
+          CBC_DATABASE_URL: postgresql://ci@localhost/unused
+        run: |
+          python -m backend.tests.test_auth_tokens
+          python -m backend.tests.test_grain_size
+          python -m backend.tests.test_org_matching
+
+  frontend-tests-and-build:
+    name: Frontend Tests & Dual Builds
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Run unit & scoring parity tests
+        run: npm test
+
+      - name: Build standard frontend bundle
+        run: npm run build
+
+      - name: Build static browser-only demo bundle
+        env:
+          VITE_DEMO_MODE: "1"
+          VITE_BASE_PATH: "/${{ github.event.repository.name }}/"
+        run: npm run build

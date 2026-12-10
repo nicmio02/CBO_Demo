@@ -1,0 +1,7 @@
+# The build installs its own node_modules; a copy from the host would replace
+# them with binaries built for another operating system.
+node_modules
+dist
+tests
+**/.env
+**/.env.*

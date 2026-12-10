@@ -1,0 +1,117 @@
+target_id,concept,basis,reference_label,bron,norm_text,norm_unit,min,max,weight,source,status,note
+1,Zandgehalte,md,,Analytico,>50%,%,50,,1,CBC Base Spec,provisional,
+1,Siltgehalte,md,,Analytico,<= 40%,%,,40,1,CBC Base Spec,provisional,
+1,Lutumgehalte,md,,Analytico,8-18%,%,8,18,1,CBC Base Spec,provisional,
+1,Organische stof,ds,,Analytico/Agro,6-10%,%,6,10,0.75,CBC Base Spec,provisional,
+1,Kalkgehalte,ds,,Analytico/Agro,<= 1%,%,,1,0.75,CBC Base Spec,provisional,
+1,pH (CaCl2/KCl),-,,Analytico/Agro,"5,5-7,9",-,5.5,7.9,0.75,CBC Base Spec,provisional,
+1,Grof materiaal > 2mm,ds,,Analytico,<= 10%,%,,10,1,CBC Base Spec,provisional,
+1,CEC,-,,Agro,>= 40 mmol+/kg DS,mmol+/kg,40,,0.5,CBC Base Spec,provisional,
+2,Lutumgehalte,ds,Lutumgehalte,Analytico/Agro,3-6,% ds,3,6,1,CBC Technical Review,reviewed,Gravimetric lutum preferred over laser
+2,Organische stof,ds,Gehalte organische stof,Analytico/Agro,6-9,% ds,6,9,0.75,CBC Technical Review,reviewed,
+2,Organische stof + lutum,ds,Organische stof + lutum,Analytico/Agro,9-15,% ds,9,15,0.75,CBC Technical Review,reviewed,New criterion; weight follows organische stof
+2,Kalkgehalte,ds,Kalkgehalte,Analytico/Agro,"<=1,5",% ds,,1.5,0.75,CBC Working Group,reviewed,Was <= 1
+2,Homogeniteit (D60/D10),-,Homogeniteit,Analytico,<=5,um/um,,5,1,CBC Technical Review,reviewed,Scored only when the lab reports it
+2,M50,-,M50-getal,Analytico,150-420,um,150,420,1,CBC Technical Review,reviewed,Scored only when the lab reports it
+2,pH (CaCl2/KCl),-,pH-waarde,Analytico/Agro,"4,8-7,0",-,4.8,7.0,0.75,CBC Working Group,reviewed,Handboek Bomen 2022; was 5.0-7.5
+2,Fosfor voorraad (P-AL),-,Fosfor voorraad,Agro,20-80,mg P2O5/100g ds,200,800,0.5,CBC Technical Review,reviewed,P-AL; x10 to mg/kg
+2,Stikstof totaal,-,Stikstof totaal,Analytico/Agro,80-240,mg N/100g ds,800,2400,0.5,CBC Technical Review,reviewed,x10 to mg/kg
+2,C/N-ratio,-,C/N-ratio,Agro,20-40,mg/mg,20,40,0.5,CBC Technical Review,reviewed,
+2,Kalium voorraad,-,Kalium voorraad,Agro,15-75,mg K2O/100g ds,150,750,0.5,CBC Technical Review,reviewed,mmol+/kg converted by molar mass
+2,Magnesium voorraad,-,Magnesium voorraad,Agro,100-300,mg Mg/kg ds,100,300,0.5,CBC Technical Review,reviewed,mmol+/kg converted by molar mass
+3,Lutumgehalte,ds,Lutumgehalte,Analytico/Agro,5-12,% ds,5,12,1,CBC Technical Review,reviewed,
+3,Leemfractie (lutum+silt),ds,Leemfractie,Analytico/Agro,17-35,% ds,17,35,1,CBC Technical Review,reviewed,Siltgehalte + lutumgehalte
+3,Organische stof,ds,Gehalte organische stof,Analytico/Agro,5-15,% ds,5,15,0.75,CBC Working Group,reviewed,Harmonised threshold: 5-15
+3,Kalkgehalte,ds,Kalkgehalte,Analytico/Agro,"1,5-10",% ds,1.5,10,0.75,CBC Technical Review,reviewed,
+3,M50,-,M50-getal,Analytico,90-200,um,90,200,1,CBC Technical Review,reviewed,Scored only when the lab reports it
+3,pH (CaCl2/KCl),-,pH-waarde,Analytico/Agro,"5,5-7,9",-,5.5,7.9,0.75,CBC Technical Review,reviewed,
+3,Fosfor voorraad (P-AL),-,Fosfor voorraad,Agro,<=25,mg P2O5/100g ds,,250,0.5,CBC Technical Review,reviewed,P-AL; x10 to mg/kg
+3,Fosfor beschikbaar,-,Fosfor beschikbaar,Agro,"<=0,8",mg P/kg ds,,0.8,0.25,CBC Technical Review,reviewed,P-CaCl2
+3,Zwavel beschikbaar,-,Zwavel beschikbaar,Agro,"2,5-750",mg S/kg ds,2.5,750,0.25,CBC Technical Review,reviewed,
+3,Ammonium,-,Ammonium,Analytico,<=50,mg NH4+/kg ds,,50,0.5,CBC Technical Review,reviewed,
+3,Calcium beschikbaar,-,Calcium beschikbaar,Agro,">=0,2",mmol Ca/L,0.2,,0.25,CBC Technical Review,reviewed,
+3,N-levering,-,N-levering,Agro,>=30,kg N/ha,30,,0.5,CBC Technical Review,reviewed,
+3,CEC,-,CEC,Agro,>=40,mmol+/kg,40,,0.5,CBC Technical Review,reviewed,
+3,CEC totaal,-,CEC totaal,Agro,>=90,%,90,,0.5,CBC Technical Review,reviewed,
+3,CEC calcium,-,CEC calcium,Agro,>=80,%,80,,0.5,CBC Technical Review,reviewed,
+3,CEC kalium,-,CEC kalium,Agro,">=0,5",%,0.5,,0.5,CBC Technical Review,reviewed,
+3,CEC magnesium,-,CEC magnesium,Agro,<=15,%,,15,0.5,CBC Technical Review,reviewed,
+3,Natrium beschikbaar,-,Natrium beschikbaar,Agro,<=400,mg Na/kg ds,,400,0.5,CBC Technical Review,reviewed,Was scored against Na-bodemvoorraad (17.4 mmol+/kg)
+3,Zink beschikbaar,-,Zink beschikbaar,Agro,<=50000,ug Zn/kg ds,,50000,0.5,CBC Technical Review,reviewed,Was scored against zink totaal
+3,Koper beschikbaar,-,Koper beschikbaar,Agro,<=500,ug Cu/kg ds,,500,0.5,CBC Technical Review,reviewed,Was scored against koper totaal
+4,Siltgehalte,ds,Siltgehalte,Analytico/Agro,<=40,% ds,,40,1,CBC Technical Review,reviewed,
+4,Lutumgehalte,ds,Lutumgehalte,Analytico/Agro,8-18,% ds,8,18,1,CBC Technical Review,reviewed,
+4,Organische stof,ds,Gehalte organische stof,Analytico/Agro,5-15,% ds,5,15,0.75,CBC Working Group,reviewed,Harmonised threshold: 5-15
+4,Kalkgehalte,ds,Kalkgehalte,Analytico/Agro,"1,5-10",% ds,1.5,10,0.75,CBC Technical Review,reviewed,
+4,M50,-,M50-getal,Analytico,>=80,um,80,,1,CBC Technical Review,reviewed,Scored only when the lab reports it
+4,pH (CaCl2/KCl),-,pH-waarde,Analytico/Agro,"5,5-7,9",-,5.5,7.9,0.75,CBC Technical Review,reviewed,
+4,Fosfor voorraad (P-AL),-,Fosfor voorraad,Agro,<=25,mg P2O5/100g ds,,250,0.5,CBC Technical Review,reviewed,P-AL; x10 to mg/kg
+4,Fosfor beschikbaar,-,Fosfor beschikbaar,Agro,"<=0,8",mg P/kg ds,,0.8,0.25,CBC Technical Review,reviewed,P-CaCl2
+4,Zwavel beschikbaar,-,Zwavel beschikbaar,Agro,"2,5-1250",mg S/kg ds,2.5,1250,0.25,CBC Technical Review,reviewed,
+4,Ammonium,-,Ammonium,Analytico,<=50,mg NH4+/kg ds,,50,0.5,CBC Technical Review,reviewed,
+4,Calcium beschikbaar,-,Calcium beschikbaar,Agro,">=0,2",mmol Ca/L,0.2,,0.25,CBC Technical Review,reviewed,
+4,N-levering,-,N-levering,Agro,>=30,kg N/ha,30,,0.5,CBC Technical Review,reviewed,
+4,CEC,-,CEC,Agro,>=70,mmol+/kg,70,,0.5,CBC Technical Review,reviewed,
+4,CEC totaal,-,CEC totaal,Agro,>=90,%,90,,0.5,CBC Technical Review,reviewed,
+4,CEC calcium,-,CEC calcium,Agro,>=80,%,80,,0.5,CBC Technical Review,reviewed,
+4,CEC kalium,-,CEC kalium,Agro,">=0,5",%,0.5,,0.5,CBC Technical Review,reviewed,
+4,CEC magnesium,-,CEC magnesium,Agro,<=15,%,,15,0.5,CBC Technical Review,reviewed,
+4,Natrium beschikbaar,-,Natrium beschikbaar,Agro,<=400,mg Na/kg ds,,400,0.5,CBC Technical Review,reviewed,Was scored against Na-bodemvoorraad (17.4 mmol+/kg)
+4,Zink beschikbaar,-,Zink beschikbaar,Agro,<=50000,ug Zn/kg ds,,50000,0.5,CBC Technical Review,reviewed,Was scored against zink totaal
+4,Koper beschikbaar,-,Koper beschikbaar,Agro,<=500,ug Cu/kg ds,,500,0.5,CBC Technical Review,reviewed,Was scored against koper totaal
+5,Siltgehalte,ds,Siltgehalte,Analytico/Agro,<=40,% ds,,40,1,CBC Technical Review,reviewed,
+5,Lutumgehalte,ds,Lutumgehalte,Analytico/Agro,8-24,% ds,8,24,1,CBC Technical Review,reviewed,
+5,Organische stof,ds,Gehalte organische stof,Analytico/Agro,3-10,% ds,3,10,0.75,CBC Working Group,reviewed,"Was 3-7 (7 optimal for a flowering grassland, stretched to 10)"
+5,Kalkgehalte,ds,Kalkgehalte,Analytico/Agro,>=3,% ds,3,,0.75,CBC Technical Review,reviewed,
+5,Homogeniteit (D60/D10),-,Homogeniteit,Analytico,40-200,um/um,40,200,1,CBC Technical Review,reviewed,Scored only when the lab reports it
+5,pH (CaCl2/KCl),-,pH-waarde,Analytico/Agro,"5,5-9",-,5.5,9,0.75,CBC Technical Review,reviewed,
+5,Fosfor voorraad (P-AL),-,Fosfor voorraad,Agro,<=25,mg P2O5/100g ds,,250,0.5,CBC Technical Review,reviewed,P-AL; x10 to mg/kg
+5,Fosfor beschikbaar,-,Fosfor beschikbaar,Agro,"<=0,8",mg P/kg ds,,0.8,0.25,CBC Technical Review,reviewed,P-CaCl2
+5,Ammonium,-,Ammonium,Analytico,<=150,mg NH4+/kg ds,,150,0.5,CBC Technical Review,reviewed,
+5,Calcium beschikbaar,-,Calcium beschikbaar,Agro,">=0,2",mmol Ca/L,0.2,,0.25,CBC Technical Review,reviewed,
+5,N-levering,-,N-levering,Agro,>=30,kg N/ha,30,,0.5,CBC Technical Review,reviewed,
+5,CEC,-,CEC,Agro,>=70,mmol+/kg,70,,0.5,CBC Technical Review,reviewed,
+5,CEC totaal,-,CEC totaal,Agro,>=90,%,90,,0.5,CBC Technical Review,reviewed,
+5,CEC calcium,-,CEC calcium,Agro,>=80,%,80,,0.5,CBC Technical Review,reviewed,
+5,CEC kalium,-,CEC kalium,Agro,">=0,5",%,0.5,,0.5,CBC Technical Review,reviewed,
+5,CEC magnesium,-,CEC magnesium,Agro,<=12,%,,12,0.5,CBC Technical Review,reviewed,
+5,Natrium beschikbaar,-,Natrium beschikbaar,Agro,<=1000,mg Na/kg ds,,1000,0.5,CBC Technical Review,reviewed,Was scored against Na-bodemvoorraad (43.5 mmol+/kg)
+5,Zink beschikbaar,-,Zink beschikbaar,Agro,<=100000,ug Zn/kg ds,,100000,0.5,CBC Technical Review,reviewed,Was scored against zink totaal
+5,Koper beschikbaar,-,Koper beschikbaar,Agro,<=500,ug Cu/kg ds,,500,0.5,CBC Technical Review,reviewed,Was scored against koper totaal
+6,Zandgehalte,ds,Zandgehalte,Analytico/Agro,<=40,% ds,,40,1,CBC Technical Review,reviewed,Was on MD basis
+6,Lutumgehalte,ds,Lutumgehalte,Analytico/Agro,20-40,% ds,20,40,1,CBC Working Group,reviewed,"Was >= 20; above 20 for erosion protection, below 40 for grass roots"
+6,Organische stof,ds,Gehalte organische stof,Analytico/Agro,<=5,% ds,,5,0.75,CBC Technical Review,reviewed,
+6,Kalkgehalte,ds,Kalkgehalte,Analytico/Agro,<=25,% ds,,25,0.75,CBC Technical Review,reviewed,
+7,Lutumgehalte,ds,Lutumgehalte,Analytico/Agro,>=8,% ds,8,,1,CBC Technical Review,reviewed,Was on MD basis
+7,Organische stof,ds,Gehalte organische stof,Analytico/Agro,<=5,% ds,,5,0.75,CBC Technical Review,reviewed,
+7,Kalkgehalte,ds,Kalkgehalte,Analytico/Agro,<=25,% ds,,25,0.75,CBC Technical Review,reviewed,
+8,Zandgehalte,ds,Zandgehalte,Analytico/Agro,>=50,% ds,50,,1,CBC Technical Review,reviewed,Was on MD basis
+8,Minerale delen < 63um,md,minerale delen <63um,Analytico,<=5,% md,,5,1,CBC Technical Review,reviewed,Replaces Silt <= 5; includes lutum
+8,Minerale delen < 250um,md,minerale delen <250um,Analytico,<=50,% md,,50,1,CBC Technical Review,reviewed,Replaces 63-250um <= 50; includes lutum
+8,Gloeiverlies,ds,Gloeiverlies,Analytico,<=3,% ds,,3,0.75,CBC Technical Review,reviewed,Replaces organische stof <= 3
+9,Zandgehalte,ds,Zandgehalte,Analytico/Agro,>=50,% ds,50,,1,CBC Technical Review,reviewed,Was on MD basis
+9,Minerale delen < 16um,md,minerale delen <16um,Analytico,<=3,% md,,3,1,CBC Technical Review,reviewed,
+9,Minerale delen < 63um,md,minerale delen <63um,Analytico,<=15,% md,,15,1,CBC Technical Review,reviewed,Replaces Silt <= 15; includes lutum
+9,Gloeiverlies,ds,Gloeiverlies,Analytico,<=3,% ds,,3,0.75,CBC Technical Review,reviewed,Replaces organische stof <= 3
+10,Zandgehalte,ds,Zandgehalte,Analytico/Agro,>=50,% ds,50,,1,CBC Technical Review,reviewed,Was on MD basis
+10,Minerale delen < 2um,md,Minerale delen <2um,Analytico,<=8,% md,,8,1,CBC Technical Review,reviewed,Replaces lutum <= 8; laser lutum
+10,Minerale delen < 63um,md,Minerale delen <63um,Analytico,<=50,% md,,50,1,CBC Technical Review,reviewed,Replaces silt <= 50; includes lutum
+11,Zandgehalte,md,,Analytico,>= 60% gesch.,% md,60,,1,CBC Base Spec,provisional,"gesch. = gescheiden, i.e. MD basis"
+11,Siltgehalte,md,,Analytico,<= 3% gesch.,% md,,3,1,CBC Working Group,reviewed,Aligned with washed-sand upper limit (<= 3%)
+12,Zandgehalte,md,,Analytico,>= 60% gesch.,% md,60,,1,CBC Working Group,reviewed,"gesch. = gescheiden, i.e. MD basis"
+12,Siltgehalte,md,,Analytico,<= 3% gesch.,% md,,3,1,CBC Working Group,reviewed,Washed-sand limit
+13,Leemfractie < 10um,md,,Analytico,>= 50 - 60 %,%,50,,1,CBC Working Group,reviewed,Lower bound set to 50%
+13,Gloeiverlies,ds,,Analytico,<= 8%,%,,8,0.75,CBC Base Spec,provisional,
+13,Zwavel totaal,-,,Analytico/Agro,< 0.05%,%,,0.05,0.25,CBC Working Group,reviewed,Aligned with Bakstenen limit (<= 0.05%)
+14,Fractie 63-250um,ds,minerale delen 63um-250um,Analytico,<=20,% ds,,20,1,CBC Technical Review,reviewed,Was on MD basis
+14,Fractie 250um-2mm,ds,minerale delen 250um-2mm,Analytico,<=60,% ds,,60,1,CBC Technical Review,reviewed,Was on MD basis
+14,Gloeiverlies,ds,Gloeiverlies,Analytico,<=8,% ds,,8,0.75,CBC Technical Review,reviewed,
+14,Organische koolstof (TOC),ds,Organische koolstof totaal,Analytico/Agro,"<=1,5",% ds,,1.5,0.75,CBC Technical Review,reviewed,
+14,Zwavel totaal,-,Zwavel totaal,Analytico/Agro,"<=0,05",% ds,,0.05,0.25,CBC Technical Review,reviewed,
+15,Zandgehalte,md,,Analytico,<= 80%,%,,80,1,CBC Base Spec,provisional,
+15,Fractie 250um-2mm,ds,,Analytico,<= 60 % ds,% ds,,60,1,CBC Working Group,reviewed,Was <= 20 on MD; Aligned with Bakstenen limits
+15,Fractie 63-250um,ds,,Analytico,<= 20 % ds,% ds,,20,1,CBC Working Group,reviewed,Was <= 60 on MD; Aligned with Bakstenen limits
+15,Leemfractie < 10um,md,,Analytico,>= 20%,%,20,,1,CBC Base Spec,provisional,
+15,Organische koolstof (TOC),ds,,Analytico/Agro,<= 1.5%,%,,1.5,0.75,CBC Base Spec,provisional,
+15,Zwavel totaal,-,,Analytico/Agro,< 0.05%,%,,0.05,0.25,CBC Base Spec,provisional,
+15,Gloeiverlies,ds,,Analytico,<= 8%,%,,8,0.75,CBC Base Spec,provisional,

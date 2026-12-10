@@ -1,0 +1,16 @@
+target_id,name,old_name,group,owner,status,note
+1,Landbouwgrond,Landbouwgrond,Grond,CBC Working Group,provisional,Baseline CBC specification
+2,Bomengrond,Bomengrond,Nature-based oplossingen,CBC Working Group,reviewed,
+3,Bomengrond op zand,Bomengrond+ op zandgrond,Nature-based oplossingen,CBC Working Group,reviewed,
+4,Bomengrond op klei,Bomengrond+ op kleigrond,Nature-based oplossingen,CBC Working Group,reviewed,
+5,Substraatlaag dijken,Toplaag,Infrastructuur / RAW toetsing,CBC Working Group,reviewed,
+6,Onderlaag dijken,Onderlaag,Infrastructuur / RAW toetsing,CBC Working Group,reviewed,
+7,Kern dijken,Kern,Infrastructuur / RAW toetsing,CBC Working Group,reviewed,
+8,Drainagezand,Drainagezand,Infrastructuur / RAW toetsing,CBC Working Group,reviewed,
+9,Straatzand,Straatzand,Infrastructuur / RAW toetsing,CBC Working Group,reviewed,
+10,Ophoogzand,Opvulzand,Infrastructuur / RAW toetsing,CBC Working Group,reviewed,
+11,Betonzand,Betonzand,Infrastructuur / RAW toetsing,CBC Working Group,provisional,Baseline CBC specification
+12,Asfaltzand,Asfaltzand,Infrastructuur / RAW toetsing,CBC Working Group,provisional,Baseline CBC specification
+13,Extrusie producten,Extrusie producten,Kleiaggregaat,CBC Working Group,provisional,Baseline CBC specification
+14,Bakstenen,Handgevormde producten,Kleiaggregaat,CBC Working Group,reviewed,
+15,Keramische producten,Keramische producten,Kleiaggregaat,CBC Working Group,provisional,Baseline CBC specification

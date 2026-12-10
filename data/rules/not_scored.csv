@@ -1,0 +1,7 @@
+target_id,reference_label,norm_text,norm_unit,reason
+3,Gehalte organische stof,">= 1/2 x lutum, liefst 1x lutum",% ds,Fixed 5-15 % range used instead of dynamic lutum ratio
+4,Gehalte organische stof,>= 1/2 x lutum,% ds,Fixed 5-15 % range used instead of dynamic lutum ratio
+3,Siltgehalte,-,% ds,No threshold defined for this target
+4,Leemfractie,-,% ds,No threshold defined for this target
+14,Chloride wateroplosbaar,"<=0,01",% ds,Water-soluble chloride is not measured; ignore for now
+14,Sulfaat wateroplosbaar,"<=0,02",% ds,Water-soluble sulphate is not measured

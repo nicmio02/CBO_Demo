@@ -1,0 +1,46 @@
+concept,basis,canonical,unit,bron,derivation
+Zandgehalte,ds,Zandgehalte (% ds),% DS,Analytico/Agro,"Lab DS value, else DS series cum(<2mm) - cum(<63um), else Zand MD x L (L = 1 - gloeiverlies - kalk - grof; OS if no gloeiverlies)"
+Zandgehalte,md,Zand (63um < fractie < 2mm),% MD,Analytico,cum(<2mm) - cum(<63um) on the mineral-basis series
+Siltgehalte,ds,Siltgehalte (% ds),% DS,Analytico/Agro,"Lab DS value, else DS series cum(<63um) - cum(<2um), else Silt MD x L"
+Siltgehalte,md,Silt (2um < fractie < 63um),% MD,Analytico,cum(<63um) - cum(<2um) on the mineral-basis series
+Lutumgehalte,ds,Lutumgehalte (% ds),% DS,Analytico/Agro,"Lab DS value (gravimetric preferred), else DS series cum(<2um), else Lutum MD x L"
+Lutumgehalte,md,Lutum (fractie < 2um),% MD,Analytico,"Gravimetric lutum converted to MD, else laser cum(<2um)"
+Leemfractie (lutum+silt),ds,Leemfractie lutum+silt (% ds),% DS,Analytico/Agro,Lutumgehalte (% ds) + Siltgehalte (% ds)
+Leemfractie (lutum+silt),md,Leem (lutum+silt),% MD,Analytico,cum(<63um) on the mineral-basis series
+Leemfractie < 10um,md,Leemfractie (fractie < 10um),% MD,Analytico,cum(<10um) on the mineral-basis series (nearest bin as proxy)
+Fractie 63-250um,ds,Fractie 63-250um (% ds),% DS,Analytico,"DS series cum(<250um) - cum(<63um), else MD x L"
+Fractie 63-250um,md,(63um < fractie < 250um),% MD,Analytico,cum(<250um) - cum(<63um) on the mineral-basis series
+Fractie 250um-2mm,ds,Fractie 250um-2mm (% ds),% DS,Analytico,"DS series cum(<2mm) - cum(<250um), else MD x L"
+Fractie 250um-2mm,md,(250um < fractie < 2mm),% MD,Analytico,cum(<2mm) - cum(<250um) on the mineral-basis series
+Minerale delen < 2um,md,Minerale Delen < 2um,% MD,Analytico,cum(<2um) on the mineral-basis series (laser)
+Minerale delen < 16um,md,Minerale Delen < 16um,% MD,Analytico,cum(<16um) on the mineral-basis series
+Minerale delen < 63um,md,Minerale Delen < 63um,% MD,Analytico,cum(<63um) on the mineral-basis series; includes lutum
+Minerale delen < 250um,md,Minerale Delen < 250um,% MD,Analytico,cum(<250um) on the mineral-basis series; includes lutum
+Organische stof,ds,Gehalte organische stof,%,Analytico/Agro,Lab value; mean of both labs when WBO and BW both report it
+Organische stof + lutum,ds,Organische stof + lutum (% ds),% DS,Analytico/Agro,Gehalte organische stof + Lutumgehalte (% ds)
+Gloeiverlies,ds,Gloeiverlies,%,Analytico,"Lab value, else 100 - gloeirest"
+Organische koolstof (TOC),ds,Gehalte organische koolstof (TOC),%,Analytico/Agro,Lab value
+Kalkgehalte,ds,Kalk (CaCO3),%,Analytico/Agro,Lab value
+Grof materiaal > 2mm,ds,Grof materiaal (fractie),%,Analytico,Lab value
+pH (CaCl2/KCl),-,pH-waarde,pH,Analytico/Agro,"pH-CaCl2 preferred, pH-KCl accepted; pH-H2O never used"
+Homogeniteit (D60/D10),-,Korrelverdeling (D60/D10),-,Analytico/Agro,Lab value only; never interpolated
+M50,-,Korrelverdeling (M50),um,Analytico/Agro,Lab value only; never interpolated
+Fosfor voorraad (P-AL),-,Fosfor voorraad,mg P2O5/kg,Agro,P-AL; mg P2O5/100 g x 10
+Fosfor beschikbaar,-,Fosfor beschikbaar,mg P/kg,Agro,P-CaCl2
+Stikstof totaal,-,Stikstof totaal (N-Kjeldahl),mg N/kg,Analytico/Agro,N-Kjeldahl or Agro N-totale bodemvoorraad; mg N/100 g x 10
+Ammonium,-,Ammonium totaal,mg NH4+/kg,Analytico,Lab value
+N-levering,-,Stikstof levering,kg N/ha,Agro,Agro N-leverend vermogen (a calculated value)
+C/N-ratio,-,C/N verhouding,-,Agro,"Lab value, else derived"
+Zwavel totaal,-,Zwavel totaal,%,Analytico/Agro,mg S/kg / 10000
+Zwavel beschikbaar,-,Zwavel beschikbaar,mg S/kg,Agro,Lab value
+CEC,-,CEC,mmol+/kg,Agro,Klei-humus (CEC)
+CEC totaal,-,CEC bezetting totaal,%,Agro,CEC-bezetting
+CEC calcium,-,CEC bezetting calcium,%,Agro,Ca-bezetting
+CEC kalium,-,CEC bezetting kalium,%,Agro,K-bezetting
+CEC magnesium,-,CEC bezetting magnesium,%,Agro,Mg-bezetting
+Kalium voorraad,-,Kalium totaal,mg K2O/kg,Agro,"K-bodemvoorraad; mmol+/kg x 47.098 (K2O 94.196 g/mol, 2 K+ per K2O)"
+Magnesium voorraad,-,Magnesium totaal,mg/kg,Agro,"Mg-bodemvoorraad; mmol+/kg x 12.15 (Mg 24.305 g/mol, 2 charges)"
+Calcium beschikbaar,-,Calcium beschikbaar,mmol Ca/L,Agro,Ca-plantbeschikbaar
+Natrium beschikbaar,-,Natrium beschikbaar,mg Na/kg,Agro,Na-plantbeschikbaar
+Zink beschikbaar,-,Zink beschikbaar,ug/kg,Agro,Zn-plantbeschikbaar
+Koper beschikbaar,-,Koper beschikbaar,ug/kg,Agro,Cu-plantbeschikbaar

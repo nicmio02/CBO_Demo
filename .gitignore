@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+uploads/
+extractions/
+data/uploads/
+frontend/dist/
+frontend/node_modules/
+testing_site/data/
+testing_site/frontend/node_modules/
+testing_site/frontend/dist/
+.DS_Store
+~$*
+.venv/
+.pytest_cache/

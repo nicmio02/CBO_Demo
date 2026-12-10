@@ -1,0 +1,65 @@
+# Turnkey local full-stack setup (PostgreSQL + FastAPI + React SPA)
+#
+# Run:
+#   docker compose up --build
+#
+# Then open http://localhost:8080
+# Demo accounts auto-seeded on first start:
+#   User:  demo@example.com  / demo1234
+#   Admin: admin@example.com / admin1234
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: cbc
+      POSTGRES_PASSWORD: cbc_local_dev_password
+      POSTGRES_DB: cbc_demo
+    volumes:
+      - cbc_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U cbc -d cbc_demo"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      CBC_ENV: development
+      CBC_DATABASE_URL: postgresql://cbc:cbc_local_dev_password@postgres:5432/cbc_demo?sslmode=disable
+      CBC_RULES_DB_PATH: /app/data/CBO_rules.db
+      CBC_LOCAL_JWT_SECRET: local-demo-jwt-secret-change-in-production
+      CBC_CORS_ORIGINS: http://localhost:8080,http://127.0.0.1:8080
+      CBC_AI_CHECKS: "0"
+      GEMINI_KEY: ${GEMINI_KEY:-}
+    volumes:
+      - ./data:/app/data
+      - ./sample_data:/app/sample_data:ro
+      - cbc_uploads:/app/uploads
+      - cbc_extractions:/app/extractions
+    command: >
+      sh -c "python scripts/seed_demo_db.py --if-empty &&
+             uvicorn backend.app.main:app --host 0.0.0.0 --port 8000"
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    depends_on:
+      - backend
+    ports:
+      - "8080:80"
+
+volumes:
+  cbc_pgdata:
+  cbc_uploads:
+  cbc_extractions:

@@ -1,0 +1,4 @@
+# Tools that are not part of the running app. Install on top of
+# backend/requirements.txt: .venv/bin/pip install -r requirements-dev.txt
+-r backend/requirements.txt
+

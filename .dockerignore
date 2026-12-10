@@ -1,0 +1,12 @@
+# The backend image gets only its code. Everything else stays out, so client
+# data, .env files and new folders never end up in the image by accident.
+# data/, uploads/ and extractions/ are mounted at run time (docker-compose.yml).
+*
+!backend/app
+!backend/requirements.lock.txt
+!pipeline
+pipeline/tests
+**/__pycache__
+**/*.py[cod]
+**/.env
+**/.env.*

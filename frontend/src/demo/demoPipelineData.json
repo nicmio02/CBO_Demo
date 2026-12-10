@@ -1,0 +1,1705 @@
+{
+  "units": {
+    "Zand (63um < fractie < 2mm)": "% MD",
+    "(250um < fractie < 2mm)": "% MD",
+    "(63um < fractie < 250um)": "% MD",
+    "Silt (2um < fractie < 63um)": "% MD",
+    "(20 < fractie < 63um)": "% MD",
+    "Leemfractie (fractie < 10um)": "% MD",
+    "Lutum (fractie < 2um)": "% MD",
+    "Leem (lutum+silt)": "% MD",
+    "Korrelverdeling (D60/D10)": "-",
+    "Korrelverdeling (M50)": "um",
+    "Gehalte organische koolstof (TOC)": "%",
+    "Gehalte organische stof": "%",
+    "Kalk (CaCO3)": "%",
+    "pH-waarde": "pH",
+    "Grof materiaal (fractie)": "%",
+    "Fosfor totaal (destructie)": "mg P2O5/kg",
+    "Fosfor beschikbaar": "mg P/kg",
+    "Stikstof totaal (N-Kjeldahl)": "mg N/kg",
+    "Ammonium totaal": "mg NH4+/kg",
+    "C/N verhouding": "-",
+    "Zwavel totaal": "%",
+    "Zwavel beschikbaar": "mg S/kg",
+    "Wateroplosbare Zouten (chloride)": "%",
+    "CEC": "mmol+/kg",
+    "Kalium totaal": "mg K2O/kg",
+    "Kalium beschikbaar": "mg K/kg",
+    "Magnesium totaal": "mg/kg",
+    "Magnesium beschikbaar": "mg Mg/kg",
+    "Calcium totaal": "mmol+/kg",
+    "Calcium beschikbaar": "mmol Ca/L",
+    "Aluminium totaal": "mg Al/kg",
+    "Natrium totaal": "mmol+/kg",
+    "Zink totaal": "ug/kg",
+    "Koper totaal": "ug/kg",
+    "Gloeiverlies": "%",
+    "Minerale Delen < 16um": "% MD",
+    "CEC bezetting totaal": "%",
+    "CEC bezetting calcium": "%",
+    "CEC bezetting kalium": "%",
+    "CEC bezetting magnesium": "%",
+    "Stikstof levering": "kg N/ha",
+    "Fosfor voorraad": "mg P2O5/kg",
+    "Natrium beschikbaar": "mg Na/kg",
+    "Zink beschikbaar": "ug/kg",
+    "Koper beschikbaar": "ug/kg",
+    "Zandgehalte (% ds)": "% DS",
+    "Siltgehalte (% ds)": "% DS",
+    "Lutumgehalte (% ds)": "% DS",
+    "Leemfractie lutum+silt (% ds)": "% DS",
+    "Fractie 63-250um (% ds)": "% DS",
+    "Fractie 250um-2mm (% ds)": "% DS",
+    "Organische stof + lutum (% ds)": "% DS",
+    "Minerale Delen < 2um": "% MD",
+    "Minerale Delen < 63um": "% MD",
+    "Minerale Delen < 250um": "% MD",
+    "Kalium totaal (destructie)": "mg/kg",
+    "Magnesium totaal (destructie)": "mg/kg",
+    "Calcium totaal (destructie)": "mg/kg",
+    "Natrium totaal (destructie)": "mg/kg"
+  },
+  "pdfs": {
+    "WBO_NorthHarbor_Analytico.pdf": {
+      "filename": "WBO_NorthHarbor_Analytico.pdf",
+      "file_size": 8814,
+      "format": "analytico_new",
+      "samples": {
+        "BW-01-S1": {
+          "raw": [
+            {
+              "parameter": "Ammonium",
+              "value": "8.5",
+              "unit": "mg/kg ds"
+            },
+            {
+              "parameter": "Calciumcarbonaat",
+              "value": "1.2",
+              "unit": "% (m/m) ds"
+            },
+            {
+              "parameter": "Droge stof",
+              "value": "74.2",
+              "unit": "% (m/m)"
+            },
+            {
+              "parameter": "Gloeiverlies",
+              "value": "2.1",
+              "unit": "% (m/m) ds"
+            },
+            {
+              "parameter": "Koper",
+              "value": "12.0",
+              "unit": "mg/kg ds"
+            },
+            {
+              "parameter": "Korrelgrootte < 16 um",
+              "value": "5.1",
+              "unit": "% min. delen"
+            },
+            {
+              "parameter": "Korrelgrootte < 2 um",
+              "value": "3.4",
+              "unit": "% min. delen"
+            },
+            {
+              "parameter": "Korrelgrootte < 2000 um",
+              "value": "100.0",
+              "unit": "% min. delen"
+            },
+            {
+              "parameter": "Korrelgrootte < 250 um",
+              "value": "38.0",
+              "unit": "% min. delen"
+            },
+            {
+              "parameter": "Korrelgrootte < 63 um",
+              "value": "7.8",
+              "unit": "% min. delen"
+            },
+            {
+              "parameter": "Korrelgrootte < 8 um",
+              "value": "4.5",
+              "unit": "% min. delen"
+            },
+            {
+              "parameter": "Korrelgrootte > 2 mm",
+              "value": "1.5",
+              "unit": "% (m/m) ds"
+            },
+            {
+              "parameter": "Lutum",
+              "value": "3.2",
+              "unit": "% (m/m) ds"
+            },
+            {
+              "parameter": "M50",
+              "value": "295",
+              "unit": "um"
+            },
+            {
+              "parameter": "Organische koolstof",
+              "value": "0.9",
+              "unit": "% (m/m) ds"
+            },
+            {
+              "parameter": "Organische stof",
+              "value": "1.8",
+              "unit": "% (m/m) ds"
+            },
+            {
+              "parameter": "Stikstof totaal",
+              "value": "420",
+              "unit": "mg/kg ds"
+            },
+            {
+              "parameter": "Zink",
+              "value": "48.0",
+              "unit": "mg/kg ds"
+            },
+            {
+              "parameter": "Zuurgraad (pH-CaCl2)",
+              "value": "7.4",
+              "unit": ""
+            },
+            {
+              "parameter": "Zwavel totaal",
+              "value": "280",
+              "unit": "mg/kg ds"
+            }
+          ],
+          "scored": {
+            "Zand (63um < fractie < 2mm)": 92.2,
+            "(250um < fractie < 2mm)": 62.0,
+            "(63um < fractie < 250um)": 30.2,
+            "Silt (2um < fractie < 63um)": 4.4,
+            "(20 < fractie < 63um)": 2.7,
+            "Leemfractie (fractie < 10um)": 5.1,
+            "Lutum (fractie < 2um)": 3.4,
+            "Leem (lutum+silt)": 7.8,
+            "Korrelverdeling (M50)": 295.0,
+            "Gehalte organische stof": 1.8,
+            "Kalk (CaCO3)": 1.2,
+            "pH-waarde": 7.4,
+            "Grof materiaal (fractie)": 1.5,
+            "Zwavel totaal": 0.028,
+            "Zink totaal": 48000.0,
+            "Koper totaal": 12000.0,
+            "Gloeiverlies": 2.1,
+            "Minerale Delen < 16um": 5.1,
+            "Zandgehalte (% ds)": 87.7744,
+            "Siltgehalte (% ds)": 4.1888,
+            "Lutumgehalte (% ds)": 3.2,
+            "Leemfractie lutum+silt (% ds)": 7.3888,
+            "Fractie 63-250um (% ds)": 28.7504,
+            "Fractie 250um-2mm (% ds)": 59.024,
+            "Organische stof + lutum (% ds)": 5.0,
+            "Minerale Delen < 2um": 3.4,
+            "Minerale Delen < 63um": 7.8,
+            "Minerale Delen < 250um": 38.0
+          },
+          "provenance": {}
+        },
+        "BW-02-S1": {
+          "raw": [
+            {
+              "parameter": "Ammonium",
+              "value": "24.0",
+              "unit": "mg/kg ds"
+            },
+            {
+              "parameter": "Calciumcarbonaat",
+              "value": "1.1",
+              "unit": "% (m/m) ds"
+            },
+            {
+              "parameter": "Droge stof",
+              "value": "62.5",
+              "unit": "% (m/m)"
+            },
+            {
+              "parameter": "Gloeiverlies",
+              "value": "7.8",
+              "unit": "% (m/m) ds"
+            },
+            {
+              "parameter": "Koper",
+              "value": "22.0",
+              "unit": "mg/kg ds"
+            },
+            {
+              "parameter": "Korrelgrootte < 16 um",
+              "value": "13.5",
+              "unit": "% min. delen"
+            },
+            {
+              "parameter": "Korrelgrootte < 2 um",
+              "value": "5.2",
+              "unit": "% min. delen"
+            },
+            {
+              "parameter": "Korrelgrootte < 2000 um",
+              "value": "100.0",
+              "unit": "% min. delen"
+            },
+            {
+              "parameter": "Korrelgrootte < 250 um",
+              "value": "68.0",
+              "unit": "% min. delen"
+            },
+            {
+              "parameter": "Korrelgrootte < 63 um",
+              "value": "21.5",
+              "unit": "% min. delen"
+            },
+            {
+              "parameter": "Korrelgrootte < 8 um",
+              "value": "11.0",
+              "unit": "% min. delen"
+            },
+            {
+              "parameter": "Korrelgrootte > 2 mm",
+              "value": "0.8",
+              "unit": "% (m/m) ds"
+            },
+            {
+              "parameter": "Lutum",
+              "value": "4.8",
+              "unit": "% (m/m) ds"
+            },
+            {
+              "parameter": "M50",
+              "value": "185",
+              "unit": "um"
+            },
+            {
+              "parameter": "Organische koolstof",
+              "value": "3.8",
+              "unit": "% (m/m) ds"
+            },
+            {
+              "parameter": "Organische stof",
+              "value": "7.2",
+              "unit": "% (m/m) ds"
+            },
+            {
+              "parameter": "Stikstof totaal",
+              "value": "1650",
+              "unit": "mg/kg ds"
+            },
+            {
+              "parameter": "Zink",
+              "value": "95.0",
+              "unit": "mg/kg ds"
+            },
+            {
+              "parameter": "Zuurgraad (pH-CaCl2)",
+              "value": "6.4",
+              "unit": ""
+            },
+            {
+              "parameter": "Zwavel totaal",
+              "value": "420",
+              "unit": "mg/kg ds"
+            }
+          ],
+          "scored": {
+            "Zand (63um < fractie < 2mm)": 78.5,
+            "(250um < fractie < 2mm)": 32.0,
+            "(63um < fractie < 250um)": 46.5,
+            "Silt (2um < fractie < 63um)": 16.3,
+            "(20 < fractie < 63um)": 8.0,
+            "Leemfractie (fractie < 10um)": 13.5,
+            "Lutum (fractie < 2um)": 5.2,
+            "Leem (lutum+silt)": 21.5,
+            "Korrelverdeling (M50)": 185.0,
+            "Gehalte organische stof": 7.2,
+            "Kalk (CaCO3)": 1.1,
+            "pH-waarde": 6.4,
+            "Grof materiaal (fractie)": 0.8,
+            "Zwavel totaal": 0.042,
+            "Zink totaal": 95000.0,
+            "Koper totaal": 22000.0,
+            "Gloeiverlies": 7.8,
+            "Minerale Delen < 16um": 13.5,
+            "Zandgehalte (% ds)": 70.8855,
+            "Siltgehalte (% ds)": 14.7189,
+            "Lutumgehalte (% ds)": 4.8,
+            "Leemfractie lutum+silt (% ds)": 19.5189,
+            "Fractie 63-250um (% ds)": 41.9895,
+            "Fractie 250um-2mm (% ds)": 28.896,
+            "Organische stof + lutum (% ds)": 12.0,
+            "Minerale Delen < 2um": 5.2,
+            "Minerale Delen < 63um": 21.5,
+            "Minerale Delen < 250um": 68.0
+          },
+          "provenance": {}
+        },
+        "BW-03-S1": {
+          "raw": [
+            {
+              "parameter": "Ammonium",
+              "value": "19.5",
+              "unit": "mg/kg ds"
+            },
+            {
+              "parameter": "Calciumcarbonaat",
+              "value": "8.5",
+              "unit": "% (m/m) ds"
+            },
+            {
+              "parameter": "Droge stof",
+              "value": "54.8",
+              "unit": "% (m/m)"
+            },
+            {
+              "parameter": "Gloeiverlies",
+              "value": "4.6",
+              "unit": "% (m/m) ds"
+            },
+            {
+              "parameter": "Koper",
+              "value": "28.0",
+              "unit": "mg/kg ds"
+            },
+            {
+              "parameter": "Korrelgrootte < 16 um",
+              "value": "58.5",
+              "unit": "% min. delen"
+            },
+            {
+              "parameter": "Korrelgrootte < 2 um",
+              "value": "27.8",
+              "unit": "% min. delen"
+            },
+            {
+              "parameter": "Korrelgrootte < 2000 um",
+              "value": "100.0",
+              "unit": "% min. delen"
+            },
+            {
+              "parameter": "Korrelgrootte < 250 um",
+              "value": "84.5",
+              "unit": "% min. delen"
+            },
+            {
+              "parameter": "Korrelgrootte < 63 um",
+              "value": "64.2",
+              "unit": "% min. delen"
+            },
+            {
+              "parameter": "Korrelgrootte < 8 um",
+              "value": "52.0",
+              "unit": "% min. delen"
+            },
+            {
+              "parameter": "Korrelgrootte > 2 mm",
+              "value": "0.5",
+              "unit": "% (m/m) ds"
+            },
+            {
+              "parameter": "Lutum",
+              "value": "24.5",
+              "unit": "% (m/m) ds"
+            },
+            {
+              "parameter": "M50",
+              "value": "42",
+              "unit": "um"
+            },
+            {
+              "parameter": "Organische koolstof",
+              "value": "1.3",
+              "unit": "% (m/m) ds"
+            },
+            {
+              "parameter": "Organische stof",
+              "value": "3.8",
+              "unit": "% (m/m) ds"
+            },
+            {
+              "parameter": "Stikstof totaal",
+              "value": "1420",
+              "unit": "mg/kg ds"
+            },
+            {
+              "parameter": "Zink",
+              "value": "118.0",
+              "unit": "mg/kg ds"
+            },
+            {
+              "parameter": "Zuurgraad (pH-CaCl2)",
+              "value": "7.5",
+              "unit": ""
+            },
+            {
+              "parameter": "Zwavel totaal",
+              "value": "390",
+              "unit": "mg/kg ds"
+            }
+          ],
+          "scored": {
+            "Zand (63um < fractie < 2mm)": 35.8,
+            "(250um < fractie < 2mm)": 15.5,
+            "(63um < fractie < 250um)": 20.3,
+            "Silt (2um < fractie < 63um)": 36.4,
+            "(20 < fractie < 63um)": 5.7,
+            "Leemfractie (fractie < 10um)": 58.5,
+            "Lutum (fractie < 2um)": 27.8,
+            "Leem (lutum+silt)": 64.2,
+            "Korrelverdeling (M50)": 42.0,
+            "Gehalte organische stof": 3.8,
+            "Kalk (CaCO3)": 8.5,
+            "pH-waarde": 7.5,
+            "Grof materiaal (fractie)": 0.5,
+            "Zwavel totaal": 0.039,
+            "Zink totaal": 118000.0,
+            "Koper totaal": 28000.0,
+            "Gloeiverlies": 4.6,
+            "Minerale Delen < 16um": 58.5,
+            "Zandgehalte (% ds)": 30.9312,
+            "Siltgehalte (% ds)": 31.4496,
+            "Lutumgehalte (% ds)": 24.5,
+            "Leemfractie lutum+silt (% ds)": 55.9496,
+            "Fractie 63-250um (% ds)": 17.5392,
+            "Fractie 250um-2mm (% ds)": 13.392,
+            "Organische stof + lutum (% ds)": 28.3,
+            "Minerale Delen < 2um": 27.8,
+            "Minerale Delen < 63um": 64.2,
+            "Minerale Delen < 250um": 84.5
+          },
+          "provenance": {}
+        },
+        "BW-04-S1": {
+          "raw": [
+            {
+              "parameter": "Ammonium",
+              "value": "38.0",
+              "unit": "mg/kg ds"
+            },
+            {
+              "parameter": "Calciumcarbonaat",
+              "value": "4.2",
+              "unit": "% (m/m) ds"
+            },
+            {
+              "parameter": "Droge stof",
+              "value": "58.1",
+              "unit": "% (m/m)"
+            },
+            {
+              "parameter": "Gloeiverlies",
+              "value": "9.8",
+              "unit": "% (m/m) ds"
+            },
+            {
+              "parameter": "Koper",
+              "value": "35.0",
+              "unit": "mg/kg ds"
+            },
+            {
+              "parameter": "Korrelgrootte < 16 um",
+              "value": "34.0",
+              "unit": "% min. delen"
+            },
+            {
+              "parameter": "Korrelgrootte < 2 um",
+              "value": "14.2",
+              "unit": "% min. delen"
+            },
+            {
+              "parameter": "Korrelgrootte < 2000 um",
+              "value": "100.0",
+              "unit": "% min. delen"
+            },
+            {
+              "parameter": "Korrelgrootte < 250 um",
+              "value": "78.0",
+              "unit": "% min. delen"
+            },
+            {
+              "parameter": "Korrelgrootte < 63 um",
+              "value": "49.5",
+              "unit": "% min. delen"
+            },
+            {
+              "parameter": "Korrelgrootte < 8 um",
+              "value": "28.5",
+              "unit": "% min. delen"
+            },
+            {
+              "parameter": "Korrelgrootte > 2 mm",
+              "value": "1.1",
+              "unit": "% (m/m) ds"
+            },
+            {
+              "parameter": "Lutum",
+              "value": "12.4",
+              "unit": "% (m/m) ds"
+            },
+            {
+              "parameter": "M50",
+              "value": "95",
+              "unit": "um"
+            },
+            {
+              "parameter": "Organische koolstof",
+              "value": "4.9",
+              "unit": "% (m/m) ds"
+            },
+            {
+              "parameter": "Organische stof",
+              "value": "9.2",
+              "unit": "% (m/m) ds"
+            },
+            {
+              "parameter": "Stikstof totaal",
+              "value": "2350",
+              "unit": "mg/kg ds"
+            },
+            {
+              "parameter": "Zink",
+              "value": "145.0",
+              "unit": "mg/kg ds"
+            },
+            {
+              "parameter": "Zuurgraad (pH-CaCl2)",
+              "value": "7.0",
+              "unit": ""
+            },
+            {
+              "parameter": "Zwavel totaal",
+              "value": "850",
+              "unit": "mg/kg ds"
+            }
+          ],
+          "scored": {
+            "Zand (63um < fractie < 2mm)": 50.5,
+            "(250um < fractie < 2mm)": 22.0,
+            "(63um < fractie < 250um)": 28.5,
+            "Silt (2um < fractie < 63um)": 35.3,
+            "(20 < fractie < 63um)": 15.5,
+            "Leemfractie (fractie < 10um)": 34.0,
+            "Lutum (fractie < 2um)": 14.2,
+            "Leem (lutum+silt)": 49.5,
+            "Korrelverdeling (M50)": 95.0,
+            "Gehalte organische stof": 9.2,
+            "Kalk (CaCO3)": 4.2,
+            "pH-waarde": 7.0,
+            "Grof materiaal (fractie)": 1.1,
+            "Zwavel totaal": 0.085,
+            "Zink totaal": 145000.0,
+            "Koper totaal": 35000.0,
+            "Gloeiverlies": 9.8,
+            "Minerale Delen < 16um": 34.0,
+            "Zandgehalte (% ds)": 42.8745,
+            "Siltgehalte (% ds)": 29.9697,
+            "Lutumgehalte (% ds)": 12.4,
+            "Leemfractie lutum+silt (% ds)": 42.3697,
+            "Fractie 63-250um (% ds)": 24.1965,
+            "Fractie 250um-2mm (% ds)": 18.678,
+            "Organische stof + lutum (% ds)": 21.6,
+            "Minerale Delen < 2um": 14.2,
+            "Minerale Delen < 63um": 49.5,
+            "Minerale Delen < 250um": 78.0
+          },
+          "provenance": {}
+        }
+      }
+    },
+    "BW_NorthHarbor_BW02_Agro.pdf": {
+      "filename": "BW_NorthHarbor_BW02_Agro.pdf",
+      "file_size": 7544,
+      "format": "bemestingswijzer",
+      "samples": {
+        "BW-02-S1": {
+          "raw": [
+            {
+              "parameter": "CEC-bezetting",
+              "value": "96",
+              "unit": "%"
+            },
+            {
+              "parameter": "Ca-bezetting",
+              "value": "84",
+              "unit": "%"
+            },
+            {
+              "parameter": "Ca-plantbeschikbaar",
+              "value": "0.65",
+              "unit": "mmol Ca/l"
+            },
+            {
+              "parameter": "K-bezetting",
+              "value": "2.5",
+              "unit": "%"
+            },
+            {
+              "parameter": "K-bodemvoorraad",
+              "value": "6.8",
+              "unit": "mmol+/kg"
+            },
+            {
+              "parameter": "Klei-humus (CEC)",
+              "value": "85",
+              "unit": "mmol+/kg"
+            },
+            {
+              "parameter": "Koolzure kalk",
+              "value": "1.2",
+              "unit": "%"
+            },
+            {
+              "parameter": "Mg-bezetting",
+              "value": "9",
+              "unit": "%"
+            },
+            {
+              "parameter": "Mg-bodemvoorraad",
+              "value": "14.2",
+              "unit": "mmol+/kg"
+            },
+            {
+              "parameter": "N-leverend vermogen",
+              "value": "65",
+              "unit": "kg N/ha"
+            },
+            {
+              "parameter": "N-totale bodemvoorraad",
+              "value": "1720",
+              "unit": "mg N/kg"
+            },
+            {
+              "parameter": "Na-plantbeschikbaar",
+              "value": "125",
+              "unit": "mg Na/kg"
+            },
+            {
+              "parameter": "Organische stof",
+              "value": "7.4",
+              "unit": "%"
+            },
+            {
+              "parameter": "P-bodemvoorraad",
+              "value": "48",
+              "unit": "mg P2O5/100 g"
+            },
+            {
+              "parameter": "P-plantbeschikbaar",
+              "value": "0.5",
+              "unit": "mg P/kg"
+            },
+            {
+              "parameter": "S-plantbeschikbaar",
+              "value": "18.5",
+              "unit": "mg S/kg"
+            },
+            {
+              "parameter": "S-totale bodemvoorraad",
+              "value": "440",
+              "unit": "mg S/kg"
+            },
+            {
+              "parameter": "Slib (<16 um)",
+              "value": "14",
+              "unit": "%"
+            },
+            {
+              "parameter": "Slib (<16 µm)",
+              "value": "14",
+              "unit": "%"
+            },
+            {
+              "parameter": "Zuurgraad (pH)",
+              "value": "6.4",
+              "unit": ""
+            }
+          ],
+          "scored": {
+            "Gehalte organische stof": 7.4,
+            "Kalk (CaCO3)": 1.2,
+            "pH-waarde": 6.4,
+            "Fosfor beschikbaar": 0.5,
+            "Stikstof totaal (N-Kjeldahl)": 1720.0,
+            "C/N verhouding": 24.9535,
+            "Zwavel totaal": 0.044,
+            "Zwavel beschikbaar": 18.5,
+            "CEC": 85.0,
+            "Kalium totaal": 320.2664,
+            "Magnesium totaal": 172.5655,
+            "Calcium beschikbaar": 0.65,
+            "Minerale Delen < 16um": 14.0,
+            "CEC bezetting totaal": 96.0,
+            "CEC bezetting calcium": 84.0,
+            "CEC bezetting kalium": 2.5,
+            "CEC bezetting magnesium": 9.0,
+            "Stikstof levering": 65.0,
+            "Fosfor voorraad": 480.0,
+            "Natrium beschikbaar": 125.0
+          },
+          "provenance": {}
+        }
+      }
+    },
+    "BW_NorthHarbor_BW04_Agro.pdf": {
+      "filename": "BW_NorthHarbor_BW04_Agro.pdf",
+      "file_size": 7545,
+      "format": "bemestingswijzer",
+      "samples": {
+        "BW-04-S1": {
+          "raw": [
+            {
+              "parameter": "CEC-bezetting",
+              "value": "98",
+              "unit": "%"
+            },
+            {
+              "parameter": "Ca-bezetting",
+              "value": "86",
+              "unit": "%"
+            },
+            {
+              "parameter": "Ca-plantbeschikbaar",
+              "value": "0.85",
+              "unit": "mmol Ca/l"
+            },
+            {
+              "parameter": "K-bezetting",
+              "value": "1.8",
+              "unit": "%"
+            },
+            {
+              "parameter": "K-bodemvoorraad",
+              "value": "8.4",
+              "unit": "mmol+/kg"
+            },
+            {
+              "parameter": "Klei-humus (CEC)",
+              "value": "115",
+              "unit": "mmol+/kg"
+            },
+            {
+              "parameter": "Koolzure kalk",
+              "value": "4.3",
+              "unit": "%"
+            },
+            {
+              "parameter": "Mg-bezetting",
+              "value": "10",
+              "unit": "%"
+            },
+            {
+              "parameter": "Mg-bodemvoorraad",
+              "value": "16.5",
+              "unit": "mmol+/kg"
+            },
+            {
+              "parameter": "N-leverend vermogen",
+              "value": "92",
+              "unit": "kg N/ha"
+            },
+            {
+              "parameter": "N-totale bodemvoorraad",
+              "value": "2410",
+              "unit": "mg N/kg"
+            },
+            {
+              "parameter": "Na-plantbeschikbaar",
+              "value": "210",
+              "unit": "mg Na/kg"
+            },
+            {
+              "parameter": "Organische stof",
+              "value": "9.0",
+              "unit": "%"
+            },
+            {
+              "parameter": "P-bodemvoorraad",
+              "value": "22",
+              "unit": "mg P2O5/100 g"
+            },
+            {
+              "parameter": "P-plantbeschikbaar",
+              "value": "0.6",
+              "unit": "mg P/kg"
+            },
+            {
+              "parameter": "S-plantbeschikbaar",
+              "value": "45.0",
+              "unit": "mg S/kg"
+            },
+            {
+              "parameter": "S-totale bodemvoorraad",
+              "value": "810",
+              "unit": "mg S/kg"
+            },
+            {
+              "parameter": "Slib (<16 um)",
+              "value": "34",
+              "unit": "%"
+            },
+            {
+              "parameter": "Slib (<16 µm)",
+              "value": "34",
+              "unit": "%"
+            },
+            {
+              "parameter": "Zuurgraad (pH)",
+              "value": "7.0",
+              "unit": ""
+            }
+          ],
+          "scored": {
+            "Gehalte organische stof": 9.0,
+            "Kalk (CaCO3)": 4.3,
+            "pH-waarde": 7.0,
+            "Fosfor beschikbaar": 0.6,
+            "Stikstof totaal (N-Kjeldahl)": 2410.0,
+            "C/N verhouding": 21.6598,
+            "Zwavel totaal": 0.081,
+            "Zwavel beschikbaar": 45.0,
+            "CEC": 115.0,
+            "Kalium totaal": 395.6232,
+            "Magnesium totaal": 200.5162,
+            "Calcium beschikbaar": 0.85,
+            "Minerale Delen < 16um": 34.0,
+            "CEC bezetting totaal": 98.0,
+            "CEC bezetting calcium": 86.0,
+            "CEC bezetting kalium": 1.8,
+            "CEC bezetting magnesium": 10.0,
+            "Stikstof levering": 92.0,
+            "Fosfor voorraad": 220.0,
+            "Natrium beschikbaar": 210.0
+          },
+          "provenance": {}
+        }
+      }
+    },
+    "WBO_WestCanal_AQUON.pdf": {
+      "filename": "WBO_WestCanal_AQUON.pdf",
+      "file_size": 17910,
+      "format": "aquon",
+      "samples": {
+        "26-001001": {
+          "raw": [
+            {
+              "parameter": "Ammonium",
+              "value": "22.0",
+              "unit": "mg/kg"
+            },
+            {
+              "parameter": "Calciumcarbonaat",
+              "value": "3.4",
+              "unit": "%"
+            },
+            {
+              "parameter": "Droge stof",
+              "value": "68.5",
+              "unit": "%"
+            },
+            {
+              "parameter": "Gloeiverlies",
+              "value": "4.8",
+              "unit": "%"
+            },
+            {
+              "parameter": "Korrelgrootte < 16 um",
+              "value": "27.0",
+              "unit": "%"
+            },
+            {
+              "parameter": "Korrelgrootte < 2 um",
+              "value": "11.0",
+              "unit": "%"
+            },
+            {
+              "parameter": "Korrelgrootte < 2000 um",
+              "value": "100.0",
+              "unit": "%"
+            },
+            {
+              "parameter": "Korrelgrootte < 250 um",
+              "value": "71.9",
+              "unit": "%"
+            },
+            {
+              "parameter": "Korrelgrootte < 63 um",
+              "value": "40.0",
+              "unit": "%"
+            },
+            {
+              "parameter": "Korrelgrootte > 2 mm",
+              "value": "2.1",
+              "unit": "%"
+            },
+            {
+              "parameter": "Organische koolstof",
+              "value": "1.9",
+              "unit": "%"
+            },
+            {
+              "parameter": "Organische stof",
+              "value": "4.2",
+              "unit": "%"
+            },
+            {
+              "parameter": "Stikstof totaal",
+              "value": "1150",
+              "unit": "mg/kg"
+            },
+            {
+              "parameter": "Zuurgraad (pH-CaCl2)",
+              "value": "7.3",
+              "unit": "DIMSLS"
+            },
+            {
+              "parameter": "Zwavel totaal",
+              "value": "380",
+              "unit": "mg/kg"
+            },
+            {
+              "parameter": "__meta_monsterpuntcode",
+              "value": "WC-SL01",
+              "unit": ""
+            }
+          ],
+          "scored": {
+            "Zand (63um < fractie < 2mm)": 60.0,
+            "(250um < fractie < 2mm)": 28.1,
+            "(63um < fractie < 250um)": 31.9,
+            "Silt (2um < fractie < 63um)": 29.0,
+            "(20 < fractie < 63um)": 13.0,
+            "Leemfractie (fractie < 10um)": 27.0,
+            "Lutum (fractie < 2um)": 11.0,
+            "Leem (lutum+silt)": 40.0,
+            "Gehalte organische koolstof (TOC)": 1.9,
+            "Gehalte organische stof": 4.2,
+            "Kalk (CaCO3)": 3.4,
+            "pH-waarde": 7.3,
+            "Grof materiaal (fractie)": 2.1,
+            "Stikstof totaal (N-Kjeldahl)": 1150.0,
+            "Ammonium totaal": 28.3328,
+            "C/N verhouding": 16.5217,
+            "Zwavel totaal": 0.038,
+            "Gloeiverlies": 4.8,
+            "Zandgehalte (% ds)": 60.0,
+            "Siltgehalte (% ds)": 29.0,
+            "Lutumgehalte (% ds)": 11.0,
+            "Leemfractie lutum+silt (% ds)": 40.0,
+            "Fractie 63-250um (% ds)": 31.9,
+            "Fractie 250um-2mm (% ds)": 28.1,
+            "Organische stof + lutum (% ds)": 15.2
+          },
+          "provenance": {}
+        },
+        "26-001002": {
+          "raw": [
+            {
+              "parameter": "Ammonium",
+              "value": "44.0",
+              "unit": "mg/kg"
+            },
+            {
+              "parameter": "Calciumcarbonaat",
+              "value": "5.1",
+              "unit": "%"
+            },
+            {
+              "parameter": "Droge stof",
+              "value": "51.2",
+              "unit": "%"
+            },
+            {
+              "parameter": "Gloeiverlies",
+              "value": "9.4",
+              "unit": "%"
+            },
+            {
+              "parameter": "Korrelgrootte < 16 um",
+              "value": "40.4",
+              "unit": "%"
+            },
+            {
+              "parameter": "Korrelgrootte < 2 um",
+              "value": "19.5",
+              "unit": "%"
+            },
+            {
+              "parameter": "Korrelgrootte < 2000 um",
+              "value": "100.0",
+              "unit": "%"
+            },
+            {
+              "parameter": "Korrelgrootte < 250 um",
+              "value": "80.3",
+              "unit": "%"
+            },
+            {
+              "parameter": "Korrelgrootte < 63 um",
+              "value": "57.5",
+              "unit": "%"
+            },
+            {
+              "parameter": "Korrelgrootte > 2 mm",
+              "value": "1.4",
+              "unit": "%"
+            },
+            {
+              "parameter": "Organische koolstof",
+              "value": "4.3",
+              "unit": "%"
+            },
+            {
+              "parameter": "Organische stof",
+              "value": "8.6",
+              "unit": "%"
+            },
+            {
+              "parameter": "Stikstof totaal",
+              "value": "2480",
+              "unit": "mg/kg"
+            },
+            {
+              "parameter": "Zuurgraad (pH-CaCl2)",
+              "value": "6.9",
+              "unit": "DIMSLS"
+            },
+            {
+              "parameter": "Zwavel totaal",
+              "value": "720",
+              "unit": "mg/kg"
+            },
+            {
+              "parameter": "__meta_monsterpuntcode",
+              "value": "WC-SL02",
+              "unit": ""
+            }
+          ],
+          "scored": {
+            "Zand (63um < fractie < 2mm)": 42.5,
+            "(250um < fractie < 2mm)": 19.7,
+            "(63um < fractie < 250um)": 22.8,
+            "Silt (2um < fractie < 63um)": 38.0,
+            "(20 < fractie < 63um)": 17.1,
+            "Leemfractie (fractie < 10um)": 40.4,
+            "Lutum (fractie < 2um)": 19.5,
+            "Leem (lutum+silt)": 57.5,
+            "Gehalte organische koolstof (TOC)": 4.3,
+            "Gehalte organische stof": 8.6,
+            "Kalk (CaCO3)": 5.1,
+            "pH-waarde": 6.9,
+            "Grof materiaal (fractie)": 1.4,
+            "Stikstof totaal (N-Kjeldahl)": 2480.0,
+            "Ammonium totaal": 56.6657,
+            "C/N verhouding": 17.3387,
+            "Zwavel totaal": 0.072,
+            "Gloeiverlies": 9.4,
+            "Zandgehalte (% ds)": 42.5,
+            "Siltgehalte (% ds)": 38.0,
+            "Lutumgehalte (% ds)": 19.5,
+            "Leemfractie lutum+silt (% ds)": 57.5,
+            "Fractie 63-250um (% ds)": 22.8,
+            "Fractie 250um-2mm (% ds)": 19.7,
+            "Organische stof + lutum (% ds)": 28.1
+          },
+          "provenance": {}
+        },
+        "26-001003": {
+          "raw": [
+            {
+              "parameter": "Ammonium",
+              "value": "6.5",
+              "unit": "mg/kg"
+            },
+            {
+              "parameter": "Calciumcarbonaat",
+              "value": "0.9",
+              "unit": "%"
+            },
+            {
+              "parameter": "Droge stof",
+              "value": "78.4",
+              "unit": "%"
+            },
+            {
+              "parameter": "Gloeiverlies",
+              "value": "1.8",
+              "unit": "%"
+            },
+            {
+              "parameter": "Korrelgrootte < 16 um",
+              "value": "6.2",
+              "unit": "%"
+            },
+            {
+              "parameter": "Korrelgrootte < 2 um",
+              "value": "2.8",
+              "unit": "%"
+            },
+            {
+              "parameter": "Korrelgrootte < 2000 um",
+              "value": "100.0",
+              "unit": "%"
+            },
+            {
+              "parameter": "Korrelgrootte < 250 um",
+              "value": "58.0",
+              "unit": "%"
+            },
+            {
+              "parameter": "Korrelgrootte < 63 um",
+              "value": "9.0",
+              "unit": "%"
+            },
+            {
+              "parameter": "Korrelgrootte > 2 mm",
+              "value": "3.8",
+              "unit": "%"
+            },
+            {
+              "parameter": "Organische koolstof",
+              "value": "0.7",
+              "unit": "%"
+            },
+            {
+              "parameter": "Organische stof",
+              "value": "1.4",
+              "unit": "%"
+            },
+            {
+              "parameter": "Stikstof totaal",
+              "value": "310",
+              "unit": "mg/kg"
+            },
+            {
+              "parameter": "Zuurgraad (pH-CaCl2)",
+              "value": "7.5",
+              "unit": "DIMSLS"
+            },
+            {
+              "parameter": "Zwavel totaal",
+              "value": "190",
+              "unit": "mg/kg"
+            },
+            {
+              "parameter": "__meta_monsterpuntcode",
+              "value": "WC-SL03",
+              "unit": ""
+            }
+          ],
+          "scored": {
+            "Zand (63um < fractie < 2mm)": 91.0,
+            "(250um < fractie < 2mm)": 42.0,
+            "(63um < fractie < 250um)": 49.0,
+            "Silt (2um < fractie < 63um)": 6.2,
+            "(20 < fractie < 63um)": 2.8,
+            "Leemfractie (fractie < 10um)": 6.2,
+            "Lutum (fractie < 2um)": 2.8,
+            "Leem (lutum+silt)": 9.0,
+            "Gehalte organische koolstof (TOC)": 0.7,
+            "Gehalte organische stof": 1.4,
+            "Kalk (CaCO3)": 0.9,
+            "pH-waarde": 7.5,
+            "Grof materiaal (fractie)": 3.8,
+            "Stikstof totaal (N-Kjeldahl)": 310.0,
+            "Ammonium totaal": 8.3711,
+            "C/N verhouding": 22.5806,
+            "Zwavel totaal": 0.019,
+            "Gloeiverlies": 1.8,
+            "Zandgehalte (% ds)": 91.0,
+            "Siltgehalte (% ds)": 6.2,
+            "Lutumgehalte (% ds)": 2.8,
+            "Leemfractie lutum+silt (% ds)": 9.0,
+            "Fractie 63-250um (% ds)": 49.0,
+            "Fractie 250um-2mm (% ds)": 42.0,
+            "Organische stof + lutum (% ds)": 4.2
+          },
+          "provenance": {}
+        }
+      }
+    }
+  },
+  "merged": {
+    "BW-02-S1": {
+      "raw": [
+        {
+          "parameter": "Ammonium",
+          "value": "24.0",
+          "unit": "mg/kg ds"
+        },
+        {
+          "parameter": "Calciumcarbonaat",
+          "value": "1.1",
+          "unit": "% (m/m) ds"
+        },
+        {
+          "parameter": "Droge stof",
+          "value": "62.5",
+          "unit": "% (m/m)"
+        },
+        {
+          "parameter": "Gloeiverlies",
+          "value": "7.8",
+          "unit": "% (m/m) ds"
+        },
+        {
+          "parameter": "Koper",
+          "value": "22.0",
+          "unit": "mg/kg ds"
+        },
+        {
+          "parameter": "Korrelgrootte < 16 um",
+          "value": "13.5",
+          "unit": "% min. delen"
+        },
+        {
+          "parameter": "Korrelgrootte < 2 um",
+          "value": "5.2",
+          "unit": "% min. delen"
+        },
+        {
+          "parameter": "Korrelgrootte < 2000 um",
+          "value": "100.0",
+          "unit": "% min. delen"
+        },
+        {
+          "parameter": "Korrelgrootte < 250 um",
+          "value": "68.0",
+          "unit": "% min. delen"
+        },
+        {
+          "parameter": "Korrelgrootte < 63 um",
+          "value": "21.5",
+          "unit": "% min. delen"
+        },
+        {
+          "parameter": "Korrelgrootte < 8 um",
+          "value": "11.0",
+          "unit": "% min. delen"
+        },
+        {
+          "parameter": "Korrelgrootte > 2 mm",
+          "value": "0.8",
+          "unit": "% (m/m) ds"
+        },
+        {
+          "parameter": "Lutum",
+          "value": "4.8",
+          "unit": "% (m/m) ds"
+        },
+        {
+          "parameter": "M50",
+          "value": "185",
+          "unit": "um"
+        },
+        {
+          "parameter": "Organische koolstof",
+          "value": "3.8",
+          "unit": "% (m/m) ds"
+        },
+        {
+          "parameter": "Organische stof",
+          "value": "7.3",
+          "unit": "% (m/m) ds"
+        },
+        {
+          "parameter": "Stikstof totaal",
+          "value": "1650",
+          "unit": "mg/kg ds"
+        },
+        {
+          "parameter": "Zink",
+          "value": "95.0",
+          "unit": "mg/kg ds"
+        },
+        {
+          "parameter": "Zuurgraad (pH-CaCl2)",
+          "value": "6.4",
+          "unit": ""
+        },
+        {
+          "parameter": "Zwavel totaal",
+          "value": "420",
+          "unit": "mg/kg ds"
+        },
+        {
+          "parameter": "CEC-bezetting",
+          "value": "96",
+          "unit": "%"
+        },
+        {
+          "parameter": "Ca-bezetting",
+          "value": "84",
+          "unit": "%"
+        },
+        {
+          "parameter": "Ca-plantbeschikbaar",
+          "value": "0.65",
+          "unit": "mmol Ca/l"
+        },
+        {
+          "parameter": "K-bezetting",
+          "value": "2.5",
+          "unit": "%"
+        },
+        {
+          "parameter": "K-bodemvoorraad",
+          "value": "6.8",
+          "unit": "mmol+/kg"
+        },
+        {
+          "parameter": "Klei-humus (CEC)",
+          "value": "85",
+          "unit": "mmol+/kg"
+        },
+        {
+          "parameter": "Koolzure kalk",
+          "value": "1.2",
+          "unit": "%"
+        },
+        {
+          "parameter": "Mg-bezetting",
+          "value": "9",
+          "unit": "%"
+        },
+        {
+          "parameter": "Mg-bodemvoorraad",
+          "value": "14.2",
+          "unit": "mmol+/kg"
+        },
+        {
+          "parameter": "N-leverend vermogen",
+          "value": "65",
+          "unit": "kg N/ha"
+        },
+        {
+          "parameter": "N-totale bodemvoorraad",
+          "value": "1720",
+          "unit": "mg N/kg"
+        },
+        {
+          "parameter": "Na-plantbeschikbaar",
+          "value": "125",
+          "unit": "mg Na/kg"
+        },
+        {
+          "parameter": "__bw__Organische stof",
+          "value": "7.4",
+          "unit": "%"
+        },
+        {
+          "parameter": "P-bodemvoorraad",
+          "value": "48",
+          "unit": "mg P2O5/100 g"
+        },
+        {
+          "parameter": "P-plantbeschikbaar",
+          "value": "0.5",
+          "unit": "mg P/kg"
+        },
+        {
+          "parameter": "S-plantbeschikbaar",
+          "value": "18.5",
+          "unit": "mg S/kg"
+        },
+        {
+          "parameter": "S-totale bodemvoorraad",
+          "value": "440",
+          "unit": "mg S/kg"
+        },
+        {
+          "parameter": "Zuurgraad (pH)",
+          "value": "6.4",
+          "unit": ""
+        }
+      ],
+      "scored": {
+        "Zand (63um < fractie < 2mm)": 78.5,
+        "(250um < fractie < 2mm)": 32.0,
+        "(63um < fractie < 250um)": 46.5,
+        "Silt (2um < fractie < 63um)": 16.3,
+        "(20 < fractie < 63um)": 8.0,
+        "Leemfractie (fractie < 10um)": 13.5,
+        "Lutum (fractie < 2um)": 5.2,
+        "Leem (lutum+silt)": 21.5,
+        "Korrelverdeling (M50)": 185.0,
+        "Gehalte organische stof": 7.3,
+        "Kalk (CaCO3)": 1.1,
+        "pH-waarde": 6.4,
+        "Grof materiaal (fractie)": 0.8,
+        "Fosfor beschikbaar": 0.5,
+        "Stikstof totaal (N-Kjeldahl)": 1720.0,
+        "C/N verhouding": 24.6163,
+        "Zwavel totaal": 0.044,
+        "Zwavel beschikbaar": 18.5,
+        "CEC": 85.0,
+        "Kalium totaal": 320.2664,
+        "Magnesium totaal": 172.5655,
+        "Calcium beschikbaar": 0.65,
+        "Zink totaal": 95000.0,
+        "Koper totaal": 22000.0,
+        "Gloeiverlies": 7.8,
+        "Minerale Delen < 16um": 13.5,
+        "CEC bezetting totaal": 96.0,
+        "CEC bezetting calcium": 84.0,
+        "CEC bezetting kalium": 2.5,
+        "CEC bezetting magnesium": 9.0,
+        "Stikstof levering": 65.0,
+        "Fosfor voorraad": 480.0,
+        "Natrium beschikbaar": 125.0,
+        "Zandgehalte (% ds)": 70.8855,
+        "Siltgehalte (% ds)": 14.7189,
+        "Lutumgehalte (% ds)": 4.8,
+        "Leemfractie lutum+silt (% ds)": 19.5189,
+        "Fractie 63-250um (% ds)": 41.9895,
+        "Fractie 250um-2mm (% ds)": 28.896,
+        "Organische stof + lutum (% ds)": 12.1,
+        "Minerale Delen < 2um": 5.2,
+        "Minerale Delen < 63um": 21.5,
+        "Minerale Delen < 250um": 68.0
+      },
+      "provenance": {}
+    },
+    "BW-04-S1": {
+      "raw": [
+        {
+          "parameter": "Ammonium",
+          "value": "38.0",
+          "unit": "mg/kg ds"
+        },
+        {
+          "parameter": "Calciumcarbonaat",
+          "value": "4.2",
+          "unit": "% (m/m) ds"
+        },
+        {
+          "parameter": "Droge stof",
+          "value": "58.1",
+          "unit": "% (m/m)"
+        },
+        {
+          "parameter": "Gloeiverlies",
+          "value": "9.8",
+          "unit": "% (m/m) ds"
+        },
+        {
+          "parameter": "Koper",
+          "value": "35.0",
+          "unit": "mg/kg ds"
+        },
+        {
+          "parameter": "Korrelgrootte < 16 um",
+          "value": "34.0",
+          "unit": "% min. delen"
+        },
+        {
+          "parameter": "Korrelgrootte < 2 um",
+          "value": "14.2",
+          "unit": "% min. delen"
+        },
+        {
+          "parameter": "Korrelgrootte < 2000 um",
+          "value": "100.0",
+          "unit": "% min. delen"
+        },
+        {
+          "parameter": "Korrelgrootte < 250 um",
+          "value": "78.0",
+          "unit": "% min. delen"
+        },
+        {
+          "parameter": "Korrelgrootte < 63 um",
+          "value": "49.5",
+          "unit": "% min. delen"
+        },
+        {
+          "parameter": "Korrelgrootte < 8 um",
+          "value": "28.5",
+          "unit": "% min. delen"
+        },
+        {
+          "parameter": "Korrelgrootte > 2 mm",
+          "value": "1.1",
+          "unit": "% (m/m) ds"
+        },
+        {
+          "parameter": "Lutum",
+          "value": "12.4",
+          "unit": "% (m/m) ds"
+        },
+        {
+          "parameter": "M50",
+          "value": "95",
+          "unit": "um"
+        },
+        {
+          "parameter": "Organische koolstof",
+          "value": "4.9",
+          "unit": "% (m/m) ds"
+        },
+        {
+          "parameter": "Organische stof",
+          "value": "9.1",
+          "unit": "% (m/m) ds"
+        },
+        {
+          "parameter": "Stikstof totaal",
+          "value": "2350",
+          "unit": "mg/kg ds"
+        },
+        {
+          "parameter": "Zink",
+          "value": "145.0",
+          "unit": "mg/kg ds"
+        },
+        {
+          "parameter": "Zuurgraad (pH-CaCl2)",
+          "value": "7.0",
+          "unit": ""
+        },
+        {
+          "parameter": "Zwavel totaal",
+          "value": "850",
+          "unit": "mg/kg ds"
+        },
+        {
+          "parameter": "CEC-bezetting",
+          "value": "98",
+          "unit": "%"
+        },
+        {
+          "parameter": "Ca-bezetting",
+          "value": "86",
+          "unit": "%"
+        },
+        {
+          "parameter": "Ca-plantbeschikbaar",
+          "value": "0.85",
+          "unit": "mmol Ca/l"
+        },
+        {
+          "parameter": "K-bezetting",
+          "value": "1.8",
+          "unit": "%"
+        },
+        {
+          "parameter": "K-bodemvoorraad",
+          "value": "8.4",
+          "unit": "mmol+/kg"
+        },
+        {
+          "parameter": "Klei-humus (CEC)",
+          "value": "115",
+          "unit": "mmol+/kg"
+        },
+        {
+          "parameter": "Koolzure kalk",
+          "value": "4.3",
+          "unit": "%"
+        },
+        {
+          "parameter": "Mg-bezetting",
+          "value": "10",
+          "unit": "%"
+        },
+        {
+          "parameter": "Mg-bodemvoorraad",
+          "value": "16.5",
+          "unit": "mmol+/kg"
+        },
+        {
+          "parameter": "N-leverend vermogen",
+          "value": "92",
+          "unit": "kg N/ha"
+        },
+        {
+          "parameter": "N-totale bodemvoorraad",
+          "value": "2410",
+          "unit": "mg N/kg"
+        },
+        {
+          "parameter": "Na-plantbeschikbaar",
+          "value": "210",
+          "unit": "mg Na/kg"
+        },
+        {
+          "parameter": "__bw__Organische stof",
+          "value": "9.0",
+          "unit": "%"
+        },
+        {
+          "parameter": "P-bodemvoorraad",
+          "value": "22",
+          "unit": "mg P2O5/100 g"
+        },
+        {
+          "parameter": "P-plantbeschikbaar",
+          "value": "0.6",
+          "unit": "mg P/kg"
+        },
+        {
+          "parameter": "S-plantbeschikbaar",
+          "value": "45.0",
+          "unit": "mg S/kg"
+        },
+        {
+          "parameter": "S-totale bodemvoorraad",
+          "value": "810",
+          "unit": "mg S/kg"
+        },
+        {
+          "parameter": "Zuurgraad (pH)",
+          "value": "7.0",
+          "unit": ""
+        }
+      ],
+      "scored": {
+        "Zand (63um < fractie < 2mm)": 50.5,
+        "(250um < fractie < 2mm)": 22.0,
+        "(63um < fractie < 250um)": 28.5,
+        "Silt (2um < fractie < 63um)": 35.3,
+        "(20 < fractie < 63um)": 15.5,
+        "Leemfractie (fractie < 10um)": 34.0,
+        "Lutum (fractie < 2um)": 14.2,
+        "Leem (lutum+silt)": 49.5,
+        "Korrelverdeling (M50)": 95.0,
+        "Gehalte organische stof": 9.1,
+        "Kalk (CaCO3)": 4.2,
+        "pH-waarde": 7.0,
+        "Grof materiaal (fractie)": 1.1,
+        "Fosfor beschikbaar": 0.6,
+        "Stikstof totaal (N-Kjeldahl)": 2410.0,
+        "C/N verhouding": 21.9004,
+        "Zwavel totaal": 0.081,
+        "Zwavel beschikbaar": 45.0,
+        "CEC": 115.0,
+        "Kalium totaal": 395.6232,
+        "Magnesium totaal": 200.5162,
+        "Calcium beschikbaar": 0.85,
+        "Zink totaal": 145000.0,
+        "Koper totaal": 35000.0,
+        "Gloeiverlies": 9.8,
+        "Minerale Delen < 16um": 34.0,
+        "CEC bezetting totaal": 98.0,
+        "CEC bezetting calcium": 86.0,
+        "CEC bezetting kalium": 1.8,
+        "CEC bezetting magnesium": 10.0,
+        "Stikstof levering": 92.0,
+        "Fosfor voorraad": 220.0,
+        "Natrium beschikbaar": 210.0,
+        "Zandgehalte (% ds)": 42.8745,
+        "Siltgehalte (% ds)": 29.9697,
+        "Lutumgehalte (% ds)": 12.4,
+        "Leemfractie lutum+silt (% ds)": 42.3697,
+        "Fractie 63-250um (% ds)": 24.1965,
+        "Fractie 250um-2mm (% ds)": 18.678,
+        "Organische stof + lutum (% ds)": 21.5,
+        "Minerale Delen < 2um": 14.2,
+        "Minerale Delen < 63um": 49.5,
+        "Minerale Delen < 250um": 78.0
+      },
+      "provenance": {}
+    }
+  }
+}

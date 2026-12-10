@@ -1,0 +1,16 @@
+# The packages the backend uses directly. The image installs the exact versions
+# in requirements.lock.txt; after changing this file, regenerate that with
+# scripts/lock_backend_requirements.sh and run the tests.
+fastapi
+uvicorn[standard]
+python-multipart
+pandas
+numpy
+pydantic
+google-genai>=2.24,<3
+PyMuPDF
+psycopg[binary]
+PyJWT
+cryptography
+python-dotenv
+openpyxl==3.1.5
